@@ -1,0 +1,34 @@
+[
+  {
+    "id": 1,
+    "name": "Tech Innovators Summit",
+    "date": "May 15, 2026",
+    "time": "10:00 AM - 05:00 PM",
+    "location": "Business Square, Islamabad",
+    "description": " A hands-on workshop on building cross-platform mobile apps using React Native and Expo."
+  },
+  {
+    "id": 2,
+    "name": "Local Food & Music Fest",
+    "date": "June 02, 2026",
+    "time": "04:00 PM - 11:00 PM",
+    "location": "F-9 Park, Islamabad",
+    "description": "Experience the best local cuisines with live performances from top underground bands."
+  },
+  {
+    "id": 3,
+    "name": "Startup Networking Night",
+    "date": "June 12, 2026",
+    "time": "06:00 PM - 09:00 PM",
+    "location": "Gulberg Greens, Islamabad",
+    "description": "Connect with startup founders and investors. A perfect night for budding entrepreneurs."
+  },
+  {
+    "id": 4,
+    "name": "React Native Workshop",
+    "date": "July 05, 2026",
+    "time": "11:00 AM - 02:00 PM",
+    "location": "Dynamics 360 Office, Islamabad",
+    "description": " Join the biggest tech gathering in Islamabad to explore AI, Web3, and the future of React development. "
+  }
+]
